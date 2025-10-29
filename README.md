@@ -11,11 +11,11 @@ The chatbot supports **multi-turn conversations**, remembering previous messages
 
 ### ✨ Features
 
-* 🗣️ **Conversational Memory** — remembers previous messages in the chat.
-* ⚡ **Groq Llama-3.3-70B** — high-speed reasoning and response generation.
-* 🧩 **LangChain Integration** — modular, extendable, and easy to customize.
-* 🌐 **Streamlit UI** — clean, responsive, and browser-ready.
-* 🔒 **Secure API Key Handling** via `.env` and `python-dotenv`.
+*  **Conversational Memory** — remembers previous messages in the chat.
+*  **Groq Llama-3.3-70B** — high-speed reasoning and response generation.
+*  **LangChain Integration** — modular, extendable, and easy to customize.
+*  **Streamlit UI** — clean, responsive, and browser-ready.
+*  **Secure API Key Handling** via `.env` and `python-dotenv`.
 
 ---
 
@@ -30,11 +30,11 @@ The chatbot supports **multi-turn conversations**, remembering previous messages
 
 ### 🧰 Tech Stack
 
-* 🐍 **Python 3.10+**
-* 🎨 **Streamlit** — interactive web app interface
-* 🧠 **LangChain** — conversation orchestration
-* ⚡ **Groq API** — Llama-3.3-70B model for ultra-fast inference
-* 🔐 **python-dotenv** — secure environment variable management
+*  **Python 3.10+**
+*  **Streamlit** — interactive web app interface
+*  **LangChain** — conversation orchestration
+*  **Groq API** — Llama-3.3-70B model for ultra-fast inference
+*  **python-dotenv** — secure environment variable management
 
 ---
 
@@ -99,7 +99,7 @@ streamlit run app.py
 ### 👩‍💻 Author
 
 **Soukaina Gadir**
-AI & Data Science Researcher | GenAI & OSINT Automation Enthusiast
+AI & Data Science Researcher 
 📍 [GitHub: @SoukainaGd](https://github.com/SoukainaGd)
 
 ---
